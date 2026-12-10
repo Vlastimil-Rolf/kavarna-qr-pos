@@ -2,7 +2,7 @@
 
 **Předmět:** Objektové modelování 1 (OMO1) – Ú6 (Spustitelný webový prototyp)  
 **Tým:** `TOM_8` (Vlastimil Rolf, Martin Šimek)  
-**Živá verze (GitHub Pages):** `[https://<uzivatel>.github.io/<nazev-repozitare>/](https://vlastimil-rolf.github.io/kavarna-qr-pos/)`
+**Živá verze (GitHub Pages):** `https://vlastimil-rolf.github.io/kavarna-qr-pos/`
 
 Klientský webový prototyp postavený výhradně na čistém **HTML5, CSS3 a modulárním vanilla ES6 JavaScriptu** (bez frameworků, bez build kroku a bez externích závislostí). Data jsou perzistována v `localStorage` a v reálném čase synchronizována mezi otevřenými kartami prohlížeče přes událost `window 'storage'` a `BroadcastChannel`.
 
